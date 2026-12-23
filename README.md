@@ -1,7 +1,7 @@
 # TickPulse24 MCP Server
 [![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-benkelaya-tickpulse24-mcp-44710f4d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-benkelaya-tickpulse24-mcp-44710f4d)
 [![TickPulse24 on Glama](https://glama.ai/mcp/connectors/com.tickpulse24.mcp/tick-pulse24/badges/score.svg)](https://glama.ai/mcp/connectors/com.tickpulse24.mcp/tick-pulse24)
-[![M8ven Trust](https://m8ven.ai/badge/mcp/benkelaya/tickpulse24-mcp)](https://m8ven.ai/mcp/benkelaya/tickpulse24-mcp?s=readme)
+[![M8ven Score](https://m8ven.ai/badge/mcp/benkelaya-tickpulse24-mcp-qnhh6u?v=0f3c90a27d88454a364dabc571475d0f)](https://m8ven.ai/mcp/benkelaya-tickpulse24-mcp-qnhh6u?s=readme)
 
 
 Official remote **Model Context Protocol (MCP)** server for **[TickPulse24](https://tickpulse24.com)** — real-time **24/7 tokenized US stocks & Pre-IPO markets** across 26 CEX/DEX venues plus live **SEC EDGAR filings** (Form 4 insider trades, Form 8-K material events, Form 13F superinvestor holdings, and Form S-1/F-1 IPO pipelines).
